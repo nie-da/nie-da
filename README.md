@@ -3,7 +3,7 @@
 I am a Biomedical Engineer and Medical Physicist specializing in Medical Image Analysis and Clinical AI. 
 
 - 🔬 **Focus:** Deep Learning for Medical Imaging (Segmentation, Denoising, Robustness).
-- 🎓 **Background:** Master's in Biomedical Engineering (TUM). Thesis on self-supervised denoising for biomedical Images.
+- 🎓 **Background:** Master's in Biomedical Engineering and Medical Physics(TUM). Thesis on self-supervised denoising for biomedical Images.
 - 🏥 **Current Project:** Building a robust 3D DICOM ingestion and Lung Tumor Segmentation pipeline (PyTorch + MONAI).
 
 #### 🛠️ Tech Stack
