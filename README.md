@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi
 
-<!--
-**nie-da/nie-da** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Biomedical Engineer and Medical Physicist specializing in Medical Image Analysis and Clinical AI. 
 
-Here are some ideas to get you started:
+- 🔬 **Focus:** Deep Learning for Medical Imaging (Segmentation, Denoising, Robustness).
+- 🎓 **Background:** Master's in Biomedical Engineering (TUM). Thesis on self-supervised denoising for biomedical Images.
+- 🏥 **Current Project:** Building a robust 3D DICOM ingestion and Lung Tumor Segmentation pipeline (PyTorch + MONAI).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
